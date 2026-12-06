@@ -1,0 +1,105 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 40
+      Color: 120; 120; 120
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Lapangan
+      Enabled: true
+      Topic:
+        Value: /field_markers
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Robot
+      Enabled: true
+      Topic:
+        Value: /robot_markers
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: Rencana jalur
+      Enabled: true
+      Color: 25; 255; 0
+      Alpha: 1
+      Line Style:
+        Line Width: 0.05
+        Value: Lines
+      Pose Style: None
+      Topic:
+        Value: /plan
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: Jejak robot
+      Enabled: true
+      Color: 255; 220; 0
+      Alpha: 1
+      Line Style:
+        Line Width: 0.06
+        Value: Lines
+      Pose Style: None
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0.03
+      Topic:
+        Value: /trail
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Kamera live
+      Enabled: true
+      Normalize Range: true
+      Topic:
+        Value: /camera/image_raw
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/Image
+      Name: Foto terakhir
+      Enabled: true
+      Normalize Range: true
+      Topic:
+        Value: /dashboard/image
+        Depth: 5
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: true
+  Global Options:
+    Fixed Frame: map
+    Frame Rate: 30
+    Background Color: 48; 48; 48
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Scale: 22
+      X: 0
+      Y: 0
+    Saved: ~
